@@ -15,6 +15,7 @@ SOURCES += \
 HEADERS += \
     Shape.h \
     shaperegistry.h \
+    shapes/CircleShape.h \
     shapes/lineshape.h
 
 # Default rules for deployment.
