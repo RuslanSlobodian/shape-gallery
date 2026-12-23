@@ -1,5 +1,5 @@
 #include <QtWidgets>
-#include "ShapeRegistry.h"
+#include "shaperegistry.h"
 
 class Canvas : public QWidget {
 public:

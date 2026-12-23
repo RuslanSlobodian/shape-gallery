@@ -1,8 +1,9 @@
-# Галерея фігур
+# Р“Р°Р»РµСЂРµСЏ С„С–РіСѓСЂ
 
-Збірка: відкрийте ShapeGallery.pro у Qt Creator і натисніть Build.
+Р—Р±С–СЂРєР°: РІС–РґРєСЂРёР№С‚Рµ ShapeGallery.pro Сѓ Qt Creator С– РЅР°С‚РёСЃРЅС–С‚СЊ Build.
 
-## Учасники
+## РЈС‡Р°СЃРЅРёРєРё
 
-| GitHub | Клас |
+| GitHub | РљР»Р°СЃ |
 |---|---|
+| log1st1ck | TriangleShape |
