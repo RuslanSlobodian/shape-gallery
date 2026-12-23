@@ -6,3 +6,4 @@
 
 | GitHub | Клас |
 |---|---|
+| YOUR_LOGIN | StarShape |
