@@ -1,5 +1,6 @@
 #include "shaperegistry.h"
 #include "shapes/lineshape.h"
+#include "shapes/RhombusShape.h"
 // підключайте свої фігури тут
 
 std::vector<std::unique_ptr<Shape>> createShapes() {
