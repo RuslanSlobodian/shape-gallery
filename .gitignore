@@ -1,0 +1,8 @@
+build/
+build-*/
+*.pro.user*
+.qmake.stash
+Makefile*
+.qtcreator/
+.vscode/
+.idea/
