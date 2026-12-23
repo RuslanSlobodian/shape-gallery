@@ -4,6 +4,7 @@
 #include <memory>
 #include <vector>
 #include "Shape.h"
+#include "squareshape.h"
 
 std::vector<std::unique_ptr<Shape>> createShapes();
 

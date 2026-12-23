@@ -10,12 +10,14 @@ CONFIG += c++17
 
 SOURCES += \
     main.cpp \
-    shaperegistry.cpp
+    shaperegistry.cpp \
+    squareshape.cpp
 
 HEADERS += \
     Shape.h \
     shaperegistry.h \
-    shapes/lineshape.h
+    shapes/lineshape.h \
+    squareshape.h
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
