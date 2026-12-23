@@ -5,4 +5,5 @@
 ## Учасники
 
 | GitHub | Клас |
+| 4 | 'feature/rhombus' | 'RhombusShape' |
 |---|---|
