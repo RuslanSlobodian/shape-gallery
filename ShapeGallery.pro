@@ -17,7 +17,7 @@ HEADERS += \
     Shape.h \
     shaperegistry.h \
     shapes/lineshape.h \
-    squareshape.h
+    shapes/squareshape.h
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
